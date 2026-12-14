@@ -41,6 +41,12 @@ html[dir="rtl"] [role="menuitemcheckbox"] {
   text-align: start !important;
 }
 
+html[dir="rtl"] button[data-turn-process],
+html[dir="rtl"] [data-turn-trigger] > button,
+html[dir="rtl"] [data-chat-group-key] > button {
+  text-align: start !important;
+}
+
 html[dir="rtl"] [class*="_panelUnpin"] {
   right: auto !important;
   left: 0 !important;
@@ -63,11 +69,11 @@ html[dir="rtl"] [class*="_leadingSeat"] {
   right: 12px !important;
 }
 
-html[dir="rtl"] [data-platform="darwin"] [class*="_leadingSeat"] {
+html[dir="rtl"][data-platform="darwin"] [class*="_leadingSeat"] {
   right: 88px !important;
 }
 
-html[dir="rtl"] [data-platform="darwin"][data-fullscreen] [class*="_leadingSeat"] {
+html[dir="rtl"][data-platform="darwin"][data-fullscreen] [class*="_leadingSeat"] {
   right: 12px !important;
 }
 `;
