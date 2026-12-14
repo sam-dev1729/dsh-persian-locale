@@ -61,7 +61,7 @@ git clone https://github.com/sam-dev1729/dsh-persian-locale.git
 - بلوک‌های کد و فیلدهای URL، ایمیل، گذرواژه و شماره تلفن همچنان چپ‌به‌راست می‌مانند تا محتوای لاتین خوانا بماند.
 - آیکون‌های جهت‌دار (فلش‌ها، Chevronهای منو و آیکون پنل کناری) آینه می‌شوند و جای‌گیری منوهای بازشونده برای RTL اصلاح می‌شود.
 - دستگیره‌های کشیدن برای تغییر اندازهٔ پنل‌ها در حالت راست‌به‌چپ موقتاً غیرفعال‌اند تا ناحیهٔ نامرئی آن‌ها در لبهٔ اشتباه قرار نگیرد.
-- نوار عنوان و منوی پنجره توسط سیستم‌عامل یا Electron مدیریت می‌شود و مستقل از این پلاگین است.
+- منوی بومی بالای پنجره (Edit/Application)، منوی tray و دیالوگ‌های Desktop در خودِ DSH Desktop ساخته می‌شوند. دیکشنری‌های Desktop فعلاً فقط زبان‌های `en, zh, ja, es, fr, de, ru, pt` را دارند و برای `fa` دیکشنری ندارند؛ بنابراین این بخش‌ها در Desktop انگلیسی می‌مانند. پلاگین‌های DSH نمی‌توانند به آن دیکشنری زبان اضافه کنند؛ فارسی‌شدن آن‌ها نیاز به پشتیبانی خود DSH Desktop دارد.
 - ممکن است بعضی صفحه‌ها یا کنترل‌های فرعی هنوز به اصلاح RTL نیاز داشته باشند. در صورت مشاهدهٔ موردی، لطفاً اسکرین‌شات و نسخهٔ DSH را در Issues گزارش کنید.
 
 ## آنچه ترجمه می‌شود و آنچه ترجمه نمی‌شود
@@ -224,7 +224,7 @@ While `fa` is active:
 - Code blocks and URL, email, password, and telephone inputs stay left-to-right.
 - Directional icons (arrows, menu chevrons, sidebar panel glyphs, send) are mirrored, and context-menu placement is adjusted for RTL.
 - Drag-to-resize panel handles are temporarily disabled in RTL so their invisible hit areas do not land on the wrong edge.
-- The window title bar and application menu are controlled by the operating system/Electron and are outside this plugin.
+- The native menu bar (Edit/Application), tray menu, and Desktop dialogs are produced by DSH Desktop itself. Its built-in dictionaries currently cover `en, zh, ja, es, fr, de, ru, pt`; there is no `fa` dictionary, so these surfaces stay in English. DSH plugins cannot add a language to that dictionary; making them Persian requires upstream DSH Desktop support.
 - Some individual screens or secondary controls may still need RTL polish. Please report remaining cases with a screenshot and DSH version.
 
 ### What is and is not translated
