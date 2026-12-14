@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Persian language pack",
-    "description": "Adds Persian (فارسی) translations for the DSH web and desktop interface. After enabling, choose فارسی in Settings → General → Language. Untranslated text falls back to English and page layout remains left-to-right. Model output, tool results, Host/CLI and server messages, Host-provided approval text, and built-in plugin display metadata stay in their source language."
+    "description": "Adds Persian (فارسی) translations for the DSH web and desktop interface and switches the page to a right-to-left layout while Persian is active. After enabling, choose فارسی in Settings → General → Language. Untranslated text falls back to English. Model output, tool results, Host/CLI and server messages, Host-provided approval text, and built-in plugin display metadata stay in their source language. Code blocks remain left-to-right, and some individual screens may still need RTL polish."
   }
 }
