@@ -1,0 +1,3 @@
+- insert:
+    - id: persian-locale
+      name: '@local/dsh-persian-locale'
