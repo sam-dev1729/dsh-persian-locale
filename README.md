@@ -1,6 +1,6 @@
 # بستهٔ زبان فارسی برای DeepSeek Harness
 
-**نسخه:** 1.1.2 · **DSH تست‌شده:** 0.2.2-rc.5 (Desktop / Web) · **مخزن:** [sam-dev1729/dsh-persian-locale](https://github.com/sam-dev1729/dsh-persian-locale)
+**نسخه:** 1.1.3 · **DSH تست‌شده:** 0.3.0-rc.2 (چیدمان RTL) / 0.2.2-rc.5 (پوشش دیکشنری) · **مخزن:** [sam-dev1729/dsh-persian-locale](https://github.com/sam-dev1729/dsh-persian-locale)
 
 پلاگینی برای [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness) که رابط وب و دسکتاپ را فارسی می‌کند و هنگام فعال‌بودن فارسی، چیدمان صفحه را راست‌به‌چپ (RTL) می‌کند.
 
@@ -109,12 +109,16 @@ git clone https://github.com/sam-dev1729/dsh-persian-locale.git
 
 ## سازگاری و محدودیت‌ها
 
-- این بسته برای فهرست ۷۷ فضای‌نام نسخهٔ `0.2.2-rc.5` ساخته شده است.
+- این بسته برای فهرست ۷۷ فضای‌نام نسخهٔ `0.2.2-rc.5` ساخته شده است؛ فضای‌نام‌های جدیدتر DSH (مثلاً `sessionPanel` در نسخهٔ 0.3) تا گسترش دیکشنری‌ها انگلیسی می‌مانند.
 - در نسخه‌های بعدی DSH، فضای‌نام یا کلید جدید تا به‌روزرسانی پلاگین به انگلیسی نمایش داده می‌شود.
 - اگر پلاگین دیگری از قبل زبان `fa` را ثبت کرده باشد، این پلاگین بدون خطا از فعال‌سازی صرف‌نظر می‌کند. اگر پلاگین دیگری دیکشنری `fa` یک فضای‌نام را در اختیار داشته باشد، همان فضای‌نام نادیده گرفته می‌شود.
 - ترجمه‌ها با هدف فارسی محاوره‌ای/رسمیِ رابط کاربری نوشته شده‌اند و ممکن است بعضی عبارت‌ها با سلیقهٔ شما متفاوت باشد.
 
 ## تغییرات
+
+### 1.1.3
+
+- بازتاب «پنل جلسه» (Session panel) نسخهٔ 0.3 به سمت چپ در چیدمان راست‌به‌چپ، همراه با دستگیره‌های کشیدن و انیمیشن ورود/خروج.
 
 ### 1.1.2
 
@@ -168,7 +172,7 @@ dsh-persian-locale/
 
 ## English
 
-**Version:** 1.1.2 · **Tested against:** DeepSeek Harness `0.2.2-rc.5` (Desktop / Web) · **Repository:** [sam-dev1729/dsh-persian-locale](https://github.com/sam-dev1729/dsh-persian-locale)
+**Version:** 1.1.3 · **Tested against:** DeepSeek Harness `0.3.0-rc.2` (RTL layout) / `0.2.2-rc.5` (dictionary coverage) · **Repository:** [sam-dev1729/dsh-persian-locale](https://github.com/sam-dev1729/dsh-persian-locale)
 
 A language-pack plugin for [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness) that adds Persian (`fa`) UI translations and switches the interface to a right-to-left (RTL) layout while Persian is active.
 
@@ -248,12 +252,13 @@ While `fa` is active:
 
 ### Compatibility and limitations
 
-- Targets the 77 locale namespaces of DSH `0.2.2-rc.5`.
+- Targets the 77 locale namespaces of DSH `0.2.2-rc.5`; newer DSH namespaces (for example `sessionPanel` in 0.3) remain in English until the dictionary set is expanded.
 - New namespaces or keys in later DSH releases stay in English until the pack is updated.
 - If another plugin already registers the `fa` language, this plugin skips activation without throwing. If another plugin owns a namespace's `fa` dictionary, that namespace is skipped.
 
 ### Changelog
 
+- **1.1.3** — Mirrored the DSH 0.3 Session panel to the left in RTL, including its drag grips and enter/exit animation.
 - **1.1.2** — Fixed dropdown-menu positioning in RTL, including the Add plugin menu.
 - **1.1.1** — Mirrored directional icons (arrows, menu chevrons, sidebar panel glyphs, send); corrected context-menu positioning in RTL.
 - **1.1.0** — RTL layout for Persian; temporarily disabled resize handles in RTL; alignment fixes for main rows and menus; expanded documentation.

@@ -110,6 +110,51 @@ html[dir="rtl"][data-platform="darwin"] [class*="_leadingSeat"] {
 html[dir="rtl"][data-platform="darwin"][data-fullscreen] [class*="_leadingSeat"] {
   right: 12px !important;
 }
+
+html[dir="rtl"] [data-session-panel] {
+  left: var(--panel-edge, 8px) !important;
+  right: auto !important;
+}
+
+html[dir="rtl"] [data-session-panel-probe] {
+  left: 0 !important;
+  right: auto !important;
+}
+
+html[dir="rtl"] [data-session-panel] [data-session-panel-grip] {
+  left: 2px !important;
+  right: auto !important;
+}
+
+html[dir="rtl"] [data-session-panel][data-session-panel-motion="enter"] {
+  animation-name: dsh-persian-panel-enter;
+}
+
+html[dir="rtl"] [data-session-panel][data-session-panel-motion="exit"] {
+  animation-name: dsh-persian-panel-exit;
+}
+
+@keyframes dsh-persian-panel-enter {
+  from {
+    opacity: 0;
+    transform: translateX(calc(-1 * var(--panel-edge, 8px)));
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes dsh-persian-panel-exit {
+  from {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateX(calc(-1 * var(--panel-edge, 8px)));
+  }
+}
 `;
 
     return {
