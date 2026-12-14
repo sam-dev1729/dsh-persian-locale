@@ -47,6 +47,28 @@ html[dir="rtl"] [data-chat-group-key] > button {
   text-align: start !important;
 }
 
+html[dir="rtl"] svg[data-icon^="dsw-icon-chevron-left-outline"],
+html[dir="rtl"] svg[data-icon^="dsw-icon-chevron-right-outline"],
+html[dir="rtl"] svg[data-icon^="dsw-icon-triangle-right-fill"],
+html[dir="rtl"] svg[data-icon^="dsw-icon-panel-left-outline"],
+html[dir="rtl"] svg[data-icon^="dsw-icon-right-up-outline"],
+html[dir="rtl"] svg[data-icon^="dsw-icon-send-outline"] {
+  scale: -1 1;
+}
+
+html[dir="rtl"] [role="menu"][data-context-menu]:not([data-submenu-layout]) {
+  left: 12px;
+  right: max(12px, anchor(right));
+  justify-self: start;
+  position-try-fallbacks: --dsh-persian-menu-flip, --dsh-menu-wide-below, --dsh-menu-above, --dsh-menu-wide-above, --dsh-menu-window, --dsh-menu-wide-window;
+}
+
+@position-try --dsh-persian-menu-flip {
+  left: max(12px, anchor(left));
+  right: 12px;
+  justify-self: end;
+}
+
 html[dir="rtl"] [class*="_panelUnpin"] {
   right: auto !important;
   left: 0 !important;

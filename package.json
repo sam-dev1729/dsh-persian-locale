@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-persian-locale",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "private": true,
   "description": "Adds a Persian (fa) language pack with right-to-left layout for the DSH web and desktop UI.",
   "type": "module",
