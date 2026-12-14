@@ -1,6 +1,6 @@
 # بستهٔ زبان فارسی برای DeepSeek Harness
 
-**نسخه:** 1.1.1 · **DSH تست‌شده:** 0.2.2-rc.5 (Desktop / Web) · **مخزن:** [sam-dev1729/dsh-persian-locale](https://github.com/sam-dev1729/dsh-persian-locale)
+**نسخه:** 1.1.2 · **DSH تست‌شده:** 0.2.2-rc.5 (Desktop / Web) · **مخزن:** [sam-dev1729/dsh-persian-locale](https://github.com/sam-dev1729/dsh-persian-locale)
 
 پلاگینی برای [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness) که رابط وب و دسکتاپ را فارسی می‌کند و هنگام فعال‌بودن فارسی، چیدمان صفحه را راست‌به‌چپ (RTL) می‌کند.
 
@@ -116,6 +116,10 @@ git clone https://github.com/sam-dev1729/dsh-persian-locale.git
 
 ## تغییرات
 
+### 1.1.2
+
+- اصلاح جای‌گیری منوهای کشویی (از جمله منوی «افزودن پلاگین») در حالت راست‌به‌چپ.
+
 ### 1.1.1
 
 - آینه‌کردن آیکون‌های جهت‌دار (فلش‌ها، فلش‌های منو، آیکون پنل کناری و ارسال).
@@ -164,7 +168,7 @@ dsh-persian-locale/
 
 ## English
 
-**Version:** 1.1.1 · **Tested against:** DeepSeek Harness `0.2.2-rc.5` (Desktop / Web) · **Repository:** [sam-dev1729/dsh-persian-locale](https://github.com/sam-dev1729/dsh-persian-locale)
+**Version:** 1.1.2 · **Tested against:** DeepSeek Harness `0.2.2-rc.5` (Desktop / Web) · **Repository:** [sam-dev1729/dsh-persian-locale](https://github.com/sam-dev1729/dsh-persian-locale)
 
 A language-pack plugin for [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness) that adds Persian (`fa`) UI translations and switches the interface to a right-to-left (RTL) layout while Persian is active.
 
@@ -250,6 +254,7 @@ While `fa` is active:
 
 ### Changelog
 
+- **1.1.2** — Fixed dropdown-menu positioning in RTL, including the Add plugin menu.
 - **1.1.1** — Mirrored directional icons (arrows, menu chevrons, sidebar panel glyphs, send); corrected context-menu positioning in RTL.
 - **1.1.0** — RTL layout for Persian; temporarily disabled resize handles in RTL; alignment fixes for main rows and menus; expanded documentation.
 - **1.0.0** — Initial Persian language pack with 77 namespaces.

@@ -56,6 +56,18 @@ html[dir="rtl"] svg[data-icon^="dsw-icon-send-outline"] {
   scale: -1 1;
 }
 
+html[dir="rtl"] [role="menu"][data-anchor-side]:not([data-anchor-side="right"]):not([data-submenu-layout]) {
+  left: 12px;
+  right: max(12px, anchor(right));
+  justify-self: start;
+}
+
+html[dir="rtl"] [role="menu"][data-anchor-align="end"]:not([data-anchor-side="right"]):not([data-submenu-layout]) {
+  left: max(12px, anchor(left));
+  right: 12px;
+  justify-self: end;
+}
+
 html[dir="rtl"] [role="menu"][data-context-menu]:not([data-submenu-layout]) {
   left: 12px;
   right: max(12px, anchor(right));
