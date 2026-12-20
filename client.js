@@ -13,6 +13,11 @@ html[dir="rtl"] [data-code-block-content] {
   text-align: left;
 }
 
+html[dir="rtl"] span:has(> kbd) {
+  direction: ltr !important;
+  unicode-bidi: isolate;
+}
+
 html[dir="rtl"] input[type="url"],
 html[dir="rtl"] input[type="email"],
 html[dir="rtl"] input[type="password"],
@@ -231,6 +236,10 @@ html[dir="rtl"] [data-custom-server-page] [class*="_problems_"] {
 html[dir="rtl"] [class*="_handBack_"] [class*="_handBackAction_"] {
   right: auto !important;
   left: 14px !important;
+}
+
+html[dir="rtl"] [data-sidebar-right-guide] button {
+  text-align: start !important;
 }
 `;
 

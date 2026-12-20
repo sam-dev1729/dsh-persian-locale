@@ -1,6 +1,6 @@
 # بستهٔ زبان فارسی برای DeepSeek Harness
 
-**نسخه:** 1.2.0 · **DSH تست‌شده:** 0.3.0-rc.4 · **مخزن:** [sam-dev1729/dsh-persian-locale](https://github.com/sam-dev1729/dsh-persian-locale)
+**نسخه:** 1.2.1 · **DSH تست‌شده:** 0.3.0-rc.4 · **مخزن:** [sam-dev1729/dsh-persian-locale](https://github.com/sam-dev1729/dsh-persian-locale)
 
 پلاگینی برای [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness) که رابط وب و دسکتاپ را فارسی می‌کند و هنگام فعال‌بودن فارسی، چیدمان صفحه را راست‌به‌چپ (RTL) می‌کند.
 
@@ -59,6 +59,7 @@ git clone https://github.com/sam-dev1729/dsh-persian-locale.git
 - پلاگین `dir="rtl"` را روی `<html>` می‌گذارد و چیدمان اصلی آینه می‌شود.
 - با تغییر زبان به زبان دیگر، جهت قبلی صفحه برمی‌گردد.
 - بلوک‌های کد و فیلدهای URL، ایمیل، گذرواژه و شماره تلفن همچنان چپ‌به‌راست می‌مانند تا محتوای لاتین خوانا بماند.
+- ترتیب کلیدهای میانبر چندبخشی مانند `Ctrl+P` در RTL حفظ می‌شود و متن کارت‌های صفحهٔ «شروع» پنل راست راست‌چین می‌شود.
 - آیکون‌های جهت‌دار (فلش‌ها، Chevronهای منو و آیکون پنل کناری) آینه می‌شوند و جای‌گیری منوهای بازشونده برای RTL اصلاح می‌شود.
 - دستگیره‌های کشیدن برای تغییر اندازهٔ پنل‌ها در حالت راست‌به‌چپ موقتاً غیرفعال‌اند تا ناحیهٔ نامرئی آن‌ها در لبهٔ اشتباه قرار نگیرد.
 - پنل راست (ترمینال‌ها و فایل‌ها) در RTL به لبهٔ چپ لنگر می‌اندازد و انیمیشن باز و بسته شدن آن آینه شده است. حاشیه و گوشهٔ گرد پنجره هم با چیدمان آینه‌ای هم‌تراز شده‌اند.
@@ -117,6 +118,11 @@ git clone https://github.com/sam-dev1729/dsh-persian-locale.git
 - ترجمه‌ها با هدف فارسی محاوره‌ای/رسمیِ رابط کاربری نوشته شده‌اند و ممکن است بعضی عبارت‌ها با سلیقهٔ شما متفاوت باشد.
 
 ## تغییرات
+
+### 1.2.1
+
+- اصلاح ترتیب نمایش کلیدهای میانبر در RTL؛ ترکیب‌هایی مثل `Ctrl+P`، `Ctrl+T` و `Ctrl+\`` دیگر برعکس نمایش داده نمی‌شوند.
+- راست‌چین شدن متن کارت‌های صفحهٔ «شروع» پنل راست (فایل‌های فضای کاری، ترمینال جدید، مرورگر و ابزارهای بیشتر) در چیدمان راست‌به‌چپ.
 
 ### 1.2.0
 
@@ -181,7 +187,7 @@ dsh-persian-locale/
 
 ## English
 
-**Version:** 1.2.0 · **Tested against:** DeepSeek Harness `0.3.0-rc.4` · **Repository:** [sam-dev1729/dsh-persian-locale](https://github.com/sam-dev1729/dsh-persian-locale)
+**Version:** 1.2.1 · **Tested against:** DeepSeek Harness `0.3.0-rc.4` · **Repository:** [sam-dev1729/dsh-persian-locale](https://github.com/sam-dev1729/dsh-persian-locale)
 
 A language-pack plugin for [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness) that adds Persian (`fa`) UI translations and switches the interface to a right-to-left (RTL) layout while Persian is active.
 
@@ -235,6 +241,7 @@ While `fa` is active:
 - The plugin sets `dir="rtl"` on `<html>`, mirroring the main layout.
 - Switching to another language restores the previous direction.
 - Code blocks and URL, email, password, and telephone inputs stay left-to-right.
+- Multi-part shortcut combinations such as `Ctrl+P` keep their left-to-right key order in RTL, and the right sidebar's Start guide cards are right-aligned.
 - Directional icons (arrows, menu chevrons, sidebar panel glyphs, send) are mirrored, and context-menu placement is adjusted for RTL.
 - Drag-to-resize panel handles are temporarily disabled in RTL so their invisible hit areas do not land on the wrong edge.
 - The right sidebar (terminals and files) anchors to the mirrored left edge in RTL, with its open/closed slide mirrored too. Frame borders and the rounded window corner follow the mirrored columns.
@@ -269,6 +276,7 @@ While `fa` is active:
 
 ### Changelog
 
+- **1.2.1** — Fixed RTL key order for multi-part shortcuts (`Ctrl+P`, `Ctrl+T`, `Ctrl+\``) and right-aligned the right sidebar Start guide card text.
 - **1.2.0** — Updated dictionary coverage for DSH `0.3.0-rc.4`: 91 namespaces and 5,217 Persian keys, including all 16 new 0.3 namespaces and new 0.3 copy. Refreshed the extraction map (nested device dictionaries and the updated directory-browser module; removed obsolete plugin-settings namespaces). Mirrored the right-sidebar anchoring and slide animation, frame borders and window corner, Session panel scrollbar padding, auto-resume card placement, and connector actions/validation lists in RTL. Build reports now read the installed DSH version automatically.
 - **1.1.3** — Mirrored the DSH 0.3 Session panel to the left in RTL, including its drag grips and enter/exit animation.
 - **1.1.2** — Fixed dropdown-menu positioning in RTL, including the Add plugin menu.
