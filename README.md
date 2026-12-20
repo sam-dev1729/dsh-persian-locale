@@ -166,7 +166,7 @@ dsh-persian-locale/
 
 ## مجوز
 
-هنوز فایل مجوزی برای این مخزن اضافه نشده است. اگر قصد دارید از این پروژه به‌صورت گسترده استفاده یا نسخهٔ مشتق منتشر کنید، ابتدا با نگهدارنده هماهنگ کنید.
+این پروژه با مجوز [MIT](LICENSE) منتشر شده است.
 
 ---
 
@@ -270,7 +270,7 @@ The plugin is client-only: it ships static dictionaries, sets a document directi
 
 ### License
 
-No license file has been added to this repository yet. If you intend to reuse the project broadly or publish a derivative, contact the maintainer first.
+Released under the [MIT License](LICENSE).
 
 ---
 
