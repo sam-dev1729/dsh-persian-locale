@@ -1,6 +1,6 @@
 # بستهٔ زبان فارسی برای DeepSeek Harness
 
-**نسخه:** 1.1.3 · **DSH تست‌شده:** 0.3.0-rc.2 (چیدمان RTL) / 0.2.2-rc.5 (پوشش دیکشنری) · **مخزن:** [sam-dev1729/dsh-persian-locale](https://github.com/sam-dev1729/dsh-persian-locale)
+**نسخه:** 1.2.0 · **DSH تست‌شده:** 0.3.0-rc.4 · **مخزن:** [sam-dev1729/dsh-persian-locale](https://github.com/sam-dev1729/dsh-persian-locale)
 
 پلاگینی برای [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness) که رابط وب و دسکتاپ را فارسی می‌کند و هنگام فعال‌بودن فارسی، چیدمان صفحه را راست‌به‌چپ (RTL) می‌کند.
 
@@ -8,7 +8,7 @@
 
 ## امکانات
 
-- ترجمهٔ فارسی رابط کاربری برای ۷۷ فضای‌نام (namespace) سرویس locale کلاینت DSH؛ در مجموع ۴٬۰۸۲ کلید ترجمه‌شده.
+- ترجمهٔ فارسی رابط کاربری برای ۹۱ فضای‌نام (namespace) سرویس locale کلاینت DSH؛ در مجموع ۵٬۲۱۷ کلید از ۵٬۴۵۰ کلید انگلیسی ترجمه شده‌اند. هر ۱۶ فضای‌نام تازهٔ نسخهٔ 0.3 پوشش داده شده‌اند؛ باقی‌مانده نام محصول یا شناسه‌های فنی و قالب‌های عددی است که عمداً انگلیسی می‌مانند.
 - افزودن گزینهٔ **فارسی** به **Settings → General → Language**.
 - چیدمان راست‌به‌چپ برای صفحهٔ فارسی؛ سایدبار، ستون گفتگو، کادر پیام و پنل‌ها آینه می‌شوند.
 - کلیدهای ترجمه‌نشده به انگلیسی برمی‌گردند؛ بنابراین پوشش ناقص رابط را از کار نمی‌اندازد.
@@ -41,7 +41,7 @@ git clone https://github.com/sam-dev1729/dsh-persian-locale.git
 ### پیش‌نیازها
 
 - DSH Desktop یا رابط وب DSH با Plugin Manager.
-- نسخهٔ تست‌شده: `0.2.2-rc.5`. این پلاگین مخصوص رابط کلاینت (وب/دسکتاپ) است و CLI یا headless DSH را تغییر نمی‌دهد.
+- نسخهٔ تست‌شده: `0.3.0-rc.4`. این پلاگین مخصوص رابط کلاینت (وب/دسکتاپ) است و CLI یا headless DSH را تغییر نمی‌دهد.
 
 ## استفاده
 
@@ -61,6 +61,8 @@ git clone https://github.com/sam-dev1729/dsh-persian-locale.git
 - بلوک‌های کد و فیلدهای URL، ایمیل، گذرواژه و شماره تلفن همچنان چپ‌به‌راست می‌مانند تا محتوای لاتین خوانا بماند.
 - آیکون‌های جهت‌دار (فلش‌ها، Chevronهای منو و آیکون پنل کناری) آینه می‌شوند و جای‌گیری منوهای بازشونده برای RTL اصلاح می‌شود.
 - دستگیره‌های کشیدن برای تغییر اندازهٔ پنل‌ها در حالت راست‌به‌چپ موقتاً غیرفعال‌اند تا ناحیهٔ نامرئی آن‌ها در لبهٔ اشتباه قرار نگیرد.
+- پنل راست (ترمینال‌ها و فایل‌ها) در RTL به لبهٔ چپ لنگر می‌اندازد و انیمیشن باز و بسته شدن آن آینه شده است. حاشیه و گوشهٔ گرد پنجره هم با چیدمان آینه‌ای هم‌تراز شده‌اند.
+- در پنل نشست، فاصلهٔ نوار پیمایش و دستگیرهٔ کشیدن با جهت راست‌به‌چپ هم‌تراز شده‌اند. کارت «از سرگیری نشست‌ها پس از راه‌اندازی مجدد» و دکمهٔ بازگرداندن کنترل ترمینال به سمت چپ منتقل می‌شوند و دکمه‌ها، فهرست خطاها و پابرگ صفحه‌های اتصال‌دهنده‌ها نیز در RTL تراز شده‌اند.
 - منوی بومی بالای پنجره (Edit/Application)، منوی tray و دیالوگ‌های Desktop در خودِ DSH Desktop ساخته می‌شوند. دیکشنری‌های Desktop فعلاً فقط زبان‌های `en, zh, ja, es, fr, de, ru, pt` را دارند و برای `fa` دیکشنری ندارند؛ بنابراین این بخش‌ها در Desktop انگلیسی می‌مانند. پلاگین‌های DSH نمی‌توانند به آن دیکشنری زبان اضافه کنند؛ فارسی‌شدن آن‌ها نیاز به پشتیبانی خود DSH Desktop دارد.
 - ممکن است بعضی صفحه‌ها یا کنترل‌های فرعی هنوز به اصلاح RTL نیاز داشته باشند. در صورت مشاهدهٔ موردی، لطفاً اسکرین‌شات و نسخهٔ DSH را در Issues گزارش کنید.
 
@@ -109,12 +111,19 @@ git clone https://github.com/sam-dev1729/dsh-persian-locale.git
 
 ## سازگاری و محدودیت‌ها
 
-- این بسته برای فهرست ۷۷ فضای‌نام نسخهٔ `0.2.2-rc.5` ساخته شده است؛ فضای‌نام‌های جدیدتر DSH (مثلاً `sessionPanel` در نسخهٔ 0.3) تا گسترش دیکشنری‌ها انگلیسی می‌مانند.
+- این بسته برای فهرست ۹۱ فضای‌نام نسخهٔ `0.3.0-rc.4` ساخته شده و تمام ۱۶ فضای‌نام تازهٔ نسخهٔ 0.3 (از جمله پنل نشست، تایم‌لاین، اتصال‌دهنده‌ها، دستگاه‌های راه دور، خواندن با صدای بلند، پخش برنامه، بازرس اسلات و از سرگیری خودکار نشست‌ها) را پوشش می‌دهد.
 - در نسخه‌های بعدی DSH، فضای‌نام یا کلید جدید تا به‌روزرسانی پلاگین به انگلیسی نمایش داده می‌شود.
 - اگر پلاگین دیگری از قبل زبان `fa` را ثبت کرده باشد، این پلاگین بدون خطا از فعال‌سازی صرف‌نظر می‌کند. اگر پلاگین دیگری دیکشنری `fa` یک فضای‌نام را در اختیار داشته باشد، همان فضای‌نام نادیده گرفته می‌شود.
 - ترجمه‌ها با هدف فارسی محاوره‌ای/رسمیِ رابط کاربری نوشته شده‌اند و ممکن است بعضی عبارت‌ها با سلیقهٔ شما متفاوت باشد.
 
 ## تغییرات
+
+### 1.2.0
+
+- به‌روزرسانی پوشش دیکشنری برای DSH `0.3.0-rc.4`: ۹۱ فضای‌نام و ۵٬۲۱۷ کلید فارسی، شامل ۱۶ فضای‌نام تازه و عبارت‌های جدید نسخهٔ 0.3 (اتصال‌دهنده‌ها، دستگاه‌های راه دور، تایم‌لاین، پنل نشست، خواندن با صدای بلند، پخش برنامه، بازرس اسلات، از سرگیری خودکار نشست‌ها و…).
+- هم‌تراز کردن استخراج دیکشنری‌ها با ساختار فعلی localeها، از جمله دیکشنری‌های تودرتوی `deviceLocales`، افزودن فضای‌نام `directory-browser` تازه و حذف فضای‌نام‌های منسوخ `settings.plugins` و `settings.pluginInventory`.
+- اصلاح‌های RTL برای نماهای تازه: لنگر پنل راست روی لبهٔ چپ و آینه‌کردن انیمیشن باز و بسته‌شدن آن، آینه‌کردن حاشیه و گوشهٔ پنجره، تکمیل جای‌گیری و نوار پیمایش پنل نشست، انتقال کارت ازسرگیری نشست به سمت چپ، و تراز کردن دکمه‌ها و فهرست خطاهای صفحه‌های اتصال‌دهنده‌ها.
+- خواندن خودکار نسخهٔ DSH نصب‌شده در گزارش ساخت و به‌روزرسانی تست‌های شبیه‌سازی برای فضای‌نام‌های فعلی.
 
 ### 1.1.3
 
@@ -159,7 +168,7 @@ dsh-persian-locale/
 
 برای گزارش ترجمهٔ نادرست، مشکل RTL یا هر باگ دیگر، یک [Issue](https://github.com/sam-dev1729/dsh-persian-locale/issues) باز کنید و در صورت امکان این موارد را ضمیمه کنید:
 
-- نسخهٔ DSH (مثلاً `0.2.2-rc.5`)
+- نسخهٔ DSH (مثلاً `0.3.0-rc.4`)
 - سیستم‌عامل
 - اسکرین‌شات از بخش مشکل‌دار
 - متن انگلیسی اصلی (اگر ترجمه اشتباه است)
@@ -172,13 +181,13 @@ dsh-persian-locale/
 
 ## English
 
-**Version:** 1.1.3 · **Tested against:** DeepSeek Harness `0.3.0-rc.2` (RTL layout) / `0.2.2-rc.5` (dictionary coverage) · **Repository:** [sam-dev1729/dsh-persian-locale](https://github.com/sam-dev1729/dsh-persian-locale)
+**Version:** 1.2.0 · **Tested against:** DeepSeek Harness `0.3.0-rc.4` · **Repository:** [sam-dev1729/dsh-persian-locale](https://github.com/sam-dev1729/dsh-persian-locale)
 
 A language-pack plugin for [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness) that adds Persian (`fa`) UI translations and switches the interface to a right-to-left (RTL) layout while Persian is active.
 
 ### Features
 
-- Persian client-UI dictionaries for 77 locale namespaces (4,082 translated keys).
+- Persian client-UI dictionaries for 91 locale namespaces (5,217 translated keys out of 5,450 English keys). All 16 namespaces new in 0.3 are covered; the remaining English strings are product names, technical identifiers, or numeric/format patterns left intentionally untranslated.
 - Adds **فارسی** to **Settings → General → Language**.
 - Right-to-left page direction while Persian is active; the main layout mirrors.
 - Missing translations fall back to English, so partial coverage does not break the interface.
@@ -208,7 +217,7 @@ git clone https://github.com/sam-dev1729/dsh-persian-locale.git
 
 Then open **Settings → Plugins → Add plugin** and enter the local directory path. The folder must contain `package.json` and `cordis.patch.yml` at its root.
 
-**Requires:** DSH Desktop or the DSH web app with Plugin Manager. Tested against `0.2.2-rc.5`; this is a client language pack and does not translate the CLI/headless interface.
+**Requires:** DSH Desktop or the DSH web app with Plugin Manager. Tested against `0.3.0-rc.4`; this is a client language pack and does not translate the CLI/headless interface.
 
 ### Usage
 
@@ -228,6 +237,8 @@ While `fa` is active:
 - Code blocks and URL, email, password, and telephone inputs stay left-to-right.
 - Directional icons (arrows, menu chevrons, sidebar panel glyphs, send) are mirrored, and context-menu placement is adjusted for RTL.
 - Drag-to-resize panel handles are temporarily disabled in RTL so their invisible hit areas do not land on the wrong edge.
+- The right sidebar (terminals and files) anchors to the mirrored left edge in RTL, with its open/closed slide mirrored too. Frame borders and the rounded window corner follow the mirrored columns.
+- Session panel scrollbar padding and drag grip, the session auto-resume card, the terminal hand-back action, connector-card actions, and connector validation lists are also mirrored or aligned for RTL.
 - The native menu bar (Edit/Application), tray menu, and Desktop dialogs are produced by DSH Desktop itself. Its built-in dictionaries currently cover `en, zh, ja, es, fr, de, ru, pt`; there is no `fa` dictionary, so these surfaces stay in English. DSH plugins cannot add a language to that dictionary; making them Persian requires upstream DSH Desktop support.
 - Some individual screens or secondary controls may still need RTL polish. Please report remaining cases with a screenshot and DSH version.
 
@@ -252,12 +263,13 @@ While `fa` is active:
 
 ### Compatibility and limitations
 
-- Targets the 77 locale namespaces of DSH `0.2.2-rc.5`; newer DSH namespaces (for example `sessionPanel` in 0.3) remain in English until the dictionary set is expanded.
+- Targets the 91 locale namespaces of DSH `0.3.0-rc.4`, including all 16 namespaces introduced in 0.3 (Session panel, Timeline, Connectors, Remote devices, Read aloud, Application cast, Slot inspector, Session auto-resume, and others).
 - New namespaces or keys in later DSH releases stay in English until the pack is updated.
 - If another plugin already registers the `fa` language, this plugin skips activation without throwing. If another plugin owns a namespace's `fa` dictionary, that namespace is skipped.
 
 ### Changelog
 
+- **1.2.0** — Updated dictionary coverage for DSH `0.3.0-rc.4`: 91 namespaces and 5,217 Persian keys, including all 16 new 0.3 namespaces and new 0.3 copy. Refreshed the extraction map (nested device dictionaries and the updated directory-browser module; removed obsolete plugin-settings namespaces). Mirrored the right-sidebar anchoring and slide animation, frame borders and window corner, Session panel scrollbar padding, auto-resume card placement, and connector actions/validation lists in RTL. Build reports now read the installed DSH version automatically.
 - **1.1.3** — Mirrored the DSH 0.3 Session panel to the left in RTL, including its drag grips and enter/exit animation.
 - **1.1.2** — Fixed dropdown-menu positioning in RTL, including the Add plugin menu.
 - **1.1.1** — Mirrored directional icons (arrows, menu chevrons, sidebar panel glyphs, send); corrected context-menu positioning in RTL.
